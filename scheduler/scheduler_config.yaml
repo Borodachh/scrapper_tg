@@ -1,0 +1,52 @@
+scheduler:
+  enabled: true
+  cron: "0 9 * * *"
+  timezone: "Europe/Moscow"
+  auto_start: true
+
+ai:
+  clustering:
+    min_links: 100
+    auto_retrain: false
+    retrain_interval_days: 30
+  
+  hybrid:
+    confidence_threshold: 0.7
+    use_api_fallback: true
+  
+  api_provider: "openai"
+  model: "gpt-4o-mini"
+  api_key_env: "OPENAI_API_KEY"
+
+export:
+  formats:
+    - csv
+    - obsidian
+  
+  csv:
+    enabled: true
+    path: "exports/favorites.csv"
+    fields:
+      - category
+      - title
+      - url
+      - date
+      - domain
+  
+  obsidian:
+    enabled: true
+    vault_path: "vault/"
+    create_folders_by_category: true
+    daily_notes: true
+    daily_notes_folder: "Daily notes"
+    frontmatter:
+      enabled: true
+      include_date: true
+      include_tags: true
+      include_url: true
+
+logging:
+  level: "INFO"
+  file: "scheduler/logs/scheduler.log"
+  max_bytes: 10485760
+  backup_count: 5

@@ -1,0 +1,57 @@
+# Telegram session files
+session_name.session
+session_name.session-journal
+*.session
+*.session-journal
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Exported data
+*.json
+!package.json
+!requirements.txt
+
+# AI models
+ai_classifier/models/*.pkl
+!ai_classifier/models/.gitkeep
+
+# Logs
+scheduler/logs/*.log
+!scheduler/logs/.gitkeep
+
+# Obsidian vault (if user wants to ignore)
+# vault/
+# !vault/.gitkeep
+
+# Exports
+exports/*.csv
+exports/*.md
+!exports/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp

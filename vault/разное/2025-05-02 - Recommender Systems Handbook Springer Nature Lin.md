@@ -1,0 +1,24 @@
+---
+type: article
+category: разное
+date: 2025-05-02
+created: 2026-02-16T01:45:47
+source: Telegram
+url: https://link.springer.com/book/10.1007/978-1-0716-2197-4
+tags: ["#разное"]
+---
+
+# [[Recommender_Systems_Handbook_|_Springer_Nature_Lin]]
+
+Ссылка: https://link.springer.com/book/10.1007/978-1-0716-2197-4
+
+**Дата сохранения:** 2025-05-02
+
+**Источник:** Избранное в Telegram
+
+## Описание
+
+The book describes in detail the classical methods, as well as extensions and novel approaches that were more recently introduced.
+
+**Диалог:** Избранное
+

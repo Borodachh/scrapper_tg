@@ -1,0 +1,24 @@
+---
+type: article
+category: разное
+date: 2025-05-02
+created: 2026-02-16T01:45:47
+source: Telegram
+url: https://www.kaggle.com/competitions/h-and-m-personalized-fashion-recommendations/discussion/324278
+tags: ["#разное"]
+---
+
+# [[H&M_Personalized_Fashion_Recommendations_|_Kaggle]]
+
+Ссылка: https://www.kaggle.com/competitions/h-and-m-personalized-fashion-recommendations/discussion/324278
+
+**Дата сохранения:** 2025-05-02
+
+**Источник:** Избранное в Telegram
+
+## Описание
+
+Provide product recommendations based on previous purchases
+
+**Диалог:** Избранное
+
